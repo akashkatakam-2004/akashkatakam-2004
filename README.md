@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Akash Katakam 👋
 
-<!--
-**akashkatakam-2004/akashkatakam-2004** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎯 Aspiring AI/ML Engineer | Building intelligent systems with LangGraph, FAISS & FastAPI
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+- **Languages:** Python
+- **AI/ML:** LangGraph, LangChain, FAISS, Groq, RAG Systems
+- **Backend:** FastAPI, REST APIs
+- **Cloud:** Google Cloud Platform (GCP), Vertex AI
+- **Tools:** Docker, Git, Postman
+
+---
+
+## 🚀 Featured Projects
+| Project | Description | Tech |
+|--------|-------------|------|
+| [JobFit AI Agent](https://github.com/akashkatakam-2004/jobfit-ai-agent) | AI-powered resume analyzer | LangGraph, Groq, FAISS |
+| [DocSense](https://github.com/akashkatakam-2004/docsense) | Intelligent document Q&A | RAG, Python |
+| [Plant Disease Detection](https://github.com/akashkatakam-2004/plant-disease-detection) | CNN-based disease classifier | Python, Deep Learning |
+
+---
+
+## 📜 Certifications
+- 🏅 Prompt Design in Vertex AI — Google Cloud (Credly)
+
+---
+
+## 📫 Connect With Me
+- 💼 [LinkedIn](https://www.linkedin.com/in/akashkatakam/)
+- 📧 akashkatakam63@gmail.com
+
+---
+
+⚡ *Currently open to AI/ML Engineer roles — let's build something impactful!*
