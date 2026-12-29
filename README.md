@@ -1,6 +1,6 @@
 # Akash Katakam
 
-**AI/ML Engineer · Hyderabad, India · Open to AI/ML roles**
+**AI/ML Engineer · KPHB, Hyderabad · Open to AI/ML roles**
 
 I build Python applications that help people find answers in documents, review recordings in Telugu, and compare crop symptoms. My background is in electronics and communication engineering. I work across retrieval, computer vision, and the APIs that bring models into web apps.
 
