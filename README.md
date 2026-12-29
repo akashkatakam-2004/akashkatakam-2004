@@ -1,59 +1,32 @@
-# Hi, I'm Akash 👋
+# Akash Katakam
 
-I build AI applications that actually work — not just Jupyter notebooks.
+**AI/ML Engineer · Hyderabad, India · Open to AI/ML roles**
 
-📍 Hyderabad | 📧 akashkatakam63@gmail.com
+I build Python applications that help people find answers in documents, review recordings in Telugu, and compare crop symptoms. My background is in electronics and communication engineering. I work across retrieval, computer vision, and the APIs that bring models into web apps.
 
----
+[LinkedIn](https://linkedin.com/in/akash-katakam) · [Hugging Face](https://huggingface.co/akashkatakam) · [Email](mailto:akashkatakam63@gmail.com)
 
-## A bit about me
+## Selected projects
 
-I'm an ECE graduate who got into AI/ML because I like building things people can use. 
+| Project | What you can try | Technical focus |
+| --- | --- | --- |
+| [Panta Doctor](https://github.com/akashkatakam-2004/panta-doctor) | Upload a rice leaf photo, compare possible matches, and listen to a Telugu symptom guide. [Evaluation and limitations](https://github.com/akashkatakam-2004/panta-doctor/blob/main/reports/scanner_status.md) | PyTorch, FastAPI, image classification |
+| [DocSense](https://github.com/akashkatakam-2004/docsense) | Ask questions about a PDF and check the cited pages as the answer streams in. | Retrieval-augmented generation, streaming |
+| [JobFit AI Agent](https://github.com/akashkatakam-2004/jobfit-ai-agent) | Compare a résumé with a job description and see which skills are missing. | LangGraph, FAISS, Groq |
+| [Audio Analysis](https://github.com/akashkatakam-2004/audio-analysis) | Turn a recording into a timestamped transcript and downloadable notes in English or Telugu. | Transcription, summarization, translation |
+| [Quick Ed Chatbot](https://github.com/akashkatakam-2004/quick-ed-chatbot) | Try a React chat widget that answers questions from a project knowledge base. | React, FastAPI, Groq |
 
-Right now, I'm focused on LLM applications — RAG systems, AI agents, and making models work in production. I've worked with Groq, Google Gemini, LangChain, and LangGraph.
+## How I evaluate my work
 
----
+In Panta Doctor, I track how often a diseased leaf ranks as healthy and how often the right category appears among the first three matches. The scanner asks for review when the models disagree. Field validation is still pending.
 
-## What I use
+## Tools I use
 
-**Languages:** Python, SQL
-
-**LLMs:** Groq (Llama 3.3 70B), Google Gemini Pro
-
-**Frameworks:** LangChain, LangGraph, FastAPI
-
-**Vector DB:** FAISS
-
-**Data stuff:** Pandas, NumPy, Matplotlib, Seaborn
-
-**Cloud:** Google Cloud (Vertex AI, Gemini API)
-
----
-
-## Projects I've built
-
-| Project | What it does |
-|---------|---------------|
-| **DocSense** | Upload a PDF, ask questions, get answers with page references. Works with both Groq and Gemini. |
-| **JobFit AI Agent** | Compares your resume with a job description and tells you what skills are missing. |
-| **Plant Disease Detection** | CNN model that identifies plant diseases from leaf images. |
-| **Watchtower** | Automation bot for monitoring and alerts. |
-
----
+- **Python and data** · SQL, pandas, NumPy, Matplotlib, Seaborn
+- **AI applications** · LangChain, LangGraph, FAISS, Groq, Gemini
+- **APIs and cloud** · FastAPI, Google Cloud, Vertex AI
 
 ## Certifications
 
 - Prompt Design in Vertex AI — Google Cloud
 - Gemini API — Google AI Studio
-
----
-
-## Find me online
-
-[LinkedIn](https://linkedin.com/in/akash-katakam) | [GitHub](https://github.com/akashkatakam-2004) | [Hugging Face](https://huggingface.co/akashkatakam)
-
-Or just email me: **akashkatakam63@gmail.com**
-
----
-
-*Looking for AI/ML Engineer roles. Let's build something useful.*
